@@ -1,12 +1,14 @@
-### Bienvenidos a la wiki del curso “Introducción a herramientas de análisis de datos de secuenciación de alto rendimiento”!
+### Bienvenidos a la wiki del curso **Introducción a herramientas de análisis de datos de secuenciación de alto rendimiento**.
 
-Este curso es ofrecido por Dirección del Centro de Investigación Tibaitatá y Academia AGROSAVIA. El curso tendrá cinco sesiones del 2 al 6 de agosto de 2021. Teniendo en cuenta las condiciones actuales y siguiendo las directrices para prevenir la propagación del coronavirus, el curso será desarrollado en línea con la ayuda de plataformas de interacción remota.
+Este curso es ofrecido por **Dirección del Centro de Investigación Tibaitatá** y **Academia AGROSAVIA** y dirigido por Dr. Gustavo Silva y Dr. Edgardo Ortiz, investigadores post-doctorales en las áreas de genética de poblaciones y sistemática filogenética de la Universidad Técnica de Múnich. 
+
+El curso tendrá cinco sesiones del 2 al 6 de agosto de 2021. Teniendo en cuenta las condiciones actuales y siguiendo las directrices para prevenir la propagación del coronavirus, el curso será desarrollado en línea con la ayuda de plataformas de interacción remota.
 
 El contenido completo del curso se puede encontrar a través de las páginas de esta wiki, que incluye conferencias grabadas en vídeo, diapositivas de las presentaciones, explicaciones detalladas paso a paso de cada práctica, incluyendo explicaciones completas de los análisis y conceptos relacionados (también mencionados en las presentaciones) y enlaces en la web para los recursos adicionales.
 
 Al inicio del curso se distribuirá una máquina vistual Ubuntu con el software y datos necesarios para la realización de las prácticas.
 
-Los participantes tendrán atención personalizada con los instructores a cargo del curso (Dr. Gustavo Silva y Dr. Edgardo Ortiz) en el horario previsto para el curso. Para ello, hemos programado sesiones en directo y este repositorio de GitHub.
+Los participantes tendrán atención personalizada con los instructores a cargo del curso en el horario previsto para el curso. Para ello, hemos programado sesiones en directo y este repositorio de GitHub.
 
 Las presentaciones y prácticas se realizarán en la plataforma Zoom.
 
@@ -20,20 +22,20 @@ Al finalizar el curso, se espera que los participantes adquieran la capacidad de
 ## Programa
 |**Sesión** |**Fecha**|**Título**|**Profesor** | **Material** |
 | :--- |:---:| --- | --- | ---:|
-| 1 | 02 Agosto, 2021 | Presentación del curso | Gustavo | [Presentación (pdf)]()<br>[Presentación (video)]() |
-| 2 | 02 Agosto, 2021 | Introducción a las plataformas de secuenciación de alto rendimiento | Gustavo | [Introducción NGS (pdf)]()<br>[Introducción NGS(video)]() |
+| 1 | 02 Agosto, 2021 | Presentación del curso | Gustavo | [Diapositivas]()<br>[Video]() |
+| 2 | 02 Agosto, 2021 | Introducción a las plataformas de secuenciación de alto rendimiento | Gustavo | [Diapositivas]()<br>[Video]() |
 | 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | - |
-| 3 | 02 Agosto, 2021 | Diseño de experimentos de NGS | - | - |
-| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | - |
-| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | - |
-| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | - |
-| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | - |
-| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | - |
-| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | - |
-| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | - |
-| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | - |
-| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | - |
-| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | - |
+| 3 | 02 Agosto, 2021 | Diseño de experimentos de NGS | Gustavo | [Diapositivas]()<br>[Video]() |
+| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo II | - | [Diapositivas]()<br>[Video]() |
+| 3 | 02 Agosto, 2021 | Introducción práctica a Linux y la línea de comandos | Gustavo | [Diapositivas]()<br>[Video]() |
+| 3 | 02 Agosto, 2021 | Bases de datos NGS, tipos de datos y formatos | Gustavo | [Diapositivas]()<br>[Video]() |
+| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | [Diapositivas]()<br>[Video]() |
+| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | [Diapositivas]()<br>[Video]() |
+| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | [Diapositivas]()<br>[Video]() |
+| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | [Diapositivas]()<br>[Video]() |
+| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | [Diapositivas]()<br>[Video]() |
+| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | [Diapositivas]()<br>[Video]() |
+| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | [Diapositivas]()<br>[Video]() |
 
 
 
