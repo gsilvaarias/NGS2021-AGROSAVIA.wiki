@@ -25,17 +25,17 @@ Al finalizar el curso, se espera que los participantes adquieran la capacidad de
 | 1 | 02 Agosto, 2021 | Presentación del curso | Gustavo | [Diapositivas]()<br>[Video]() |
 | 2 | 02 Agosto, 2021 | Introducción a las plataformas de secuenciación de alto rendimiento | Gustavo | [Diapositivas]()<br>[Video]() |
 | 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | - |
-| 3 | 02 Agosto, 2021 | Diseño de experimentos de NGS | Gustavo | [Diapositivas]()<br>[Video]() |
-| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo II | - | [Diapositivas]()<br>[Video]() |
-| 3 | 02 Agosto, 2021 | Introducción práctica a Linux y la línea de comandos | Gustavo | [Diapositivas]()<br>[Video]() |
-| 3 | 02 Agosto, 2021 | Bases de datos NGS, tipos de datos y formatos | Gustavo | [Diapositivas]()<br>[Video]() |
-| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | [Diapositivas]()<br>[Video]() |
-| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | [Diapositivas]()<br>[Video]() |
-| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | [Diapositivas]()<br>[Video]() |
-| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | [Diapositivas]()<br>[Video]() |
-| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | [Diapositivas]()<br>[Video]() |
-| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | [Diapositivas]()<br>[Video]() |
-| 3 | 02 Agosto, 2021 | Presentación de los participantes del grupo I | - | [Diapositivas]()<br>[Video]() |
+| 4 | 02 Agosto, 2021 | Diseño de experimentos de NGS | Gustavo | [Diapositivas]()<br>[Video]() |
+| 5 | 02 Agosto, 2021 | Presentación de los participantes del grupo II | - | [Diapositivas]()<br>[Video]() |
+| 6 | 02 Agosto, 2021 | Introducción práctica a Linux y la línea de comandos | Gustavo | [Diapositivas]()<br>[Video]() |
+| 7 | 03 Agosto, 2021 | Control de calidad y limpieza de datos | Edgardo | [Diapositivas]()<br>[Video]() |
+| 8 | 03 Agosto, 2021 | Bases de datos NGS, tipos de datos y formatos | Gustavo | [Diapositivas]()<br>[Video]() |
+| 9 | 04 Agosto, 2021 | Ensamblado de genoma *de novo* | Edgardo | [Diapositivas]()<br>[Video]() |
+| 10 | 04 Agosto, 2021 | Ensamblado de transcriptoma *de novo* | Gustavo | [Diapositivas]()<br>[Video]() |
+| 11 | 05 Agosto, 2021 | Librerías genómicas de representación reducida I | Edgardo | [Diapositivas]()<br>[Video]() |
+| 12 | 05 Agosto, 2021 | Librerías genómicas de representación reducida II | Gustavo | [Diapositivas]()<br>[Video]() |
+| 13 | 06 Agosto, 2021 | Mapeo de ‘reads’ a genoma de referencia  | Edgardo | [Diapositivas]()<br>[Video]() |
+| 14 | 06 Agosto, 2021 | Detección de variaciones | Gustavo | [Diapositivas]()<br>[Video]() |
 
 
 
