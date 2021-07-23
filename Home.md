@@ -2,7 +2,7 @@
 
 Este curso es ofrecido por **Dirección del Centro de Investigación Tibaitatá** y **Academia AGROSAVIA** y dirigido por Dr. Gustavo Silva y Dr. Edgardo Ortiz, investigadores post-doctorales en las áreas de genética de poblaciones y sistemática filogenética de la Universidad Técnica de Múnich. 
 
-El curso tendrá cinco sesiones del 2 al 6 de agosto de 2021. Teniendo en cuenta las condiciones actuales y siguiendo las directrices para prevenir la propagación del coronavirus, el curso será desarrollado en línea con la ayuda de plataformas de interacción remota.
+El curso tendrá cinco sesiones del 26 al 30 de agosto de 2021. Teniendo en cuenta las condiciones actuales y siguiendo las directrices para prevenir la propagación del coronavirus, el curso será desarrollado en línea con la ayuda de plataformas de interacción remota.
 
 El contenido completo del curso se puede encontrar a través de las páginas de esta wiki, que incluye conferencias grabadas en vídeo, diapositivas de las presentaciones, explicaciones detalladas paso a paso de cada práctica, incluyendo explicaciones completas de los análisis y conceptos relacionados (también mencionados en las presentaciones) y enlaces en la web para los recursos adicionales.
 
