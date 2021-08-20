@@ -25,7 +25,7 @@ Al finalizar el curso, se espera que los participantes adquieran la capacidad de
 | 1 | 23/08 - 11-12 am| Presentación de los participantes del grupo II | - | - |
 | 1 | 23/08 - 2-4 pm | [Conexión al cluster](https://github.com/gsilvaarias/NGS2021-AGROSAVIA/wiki/00.-Conexi%C3%B3n-al-cluster)<br>[Introducción práctica a Linux y la línea de comandos](https://github.com/gsilvaarias/NGS2021-AGROSAVIA/wiki/01.-Linux-Commands-Cheat-Sheet) | Gustavo | [Diapositivas]()<br>[Video]() |
 ||||||
-| 2 | 24/08 - 8-11 am | Bases de datos NGS, tipos de datos y formatos | Gustavo | [Diapositivas]()<br>[Video]() |
+| 2 | 24/08 - 8-11 am | [Bases de datos NGS, tipos de datos y formatos](https://github.com/gsilvaarias/NGS2021-AGROSAVIA/wiki/02.-Bases-de-datos-y-formatos-de-archivos-NGS) | Gustavo | [Diapositivas]()<br>[Video]() |
 | 2 | 24/08 - 1-4 pm | Control de calidad y limpieza de datos | Edgardo | [Diapositivas]()<br>[Video]() |
 ||||||
 | 3 | 25/08 - 8-11 am | Ensamblado de genoma *de novo* | Edgardo | [Diapositivas]()<br>[Video]() |
