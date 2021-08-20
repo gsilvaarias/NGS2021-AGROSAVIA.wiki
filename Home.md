@@ -10,11 +10,7 @@ Al inicio del curso se distribuirá una máquina vistual Ubuntu con el software 
 
 Los participantes tendrán atención personalizada con los instructores a cargo del curso en el horario previsto para el curso. Para ello, hemos programado sesiones en directo y este repositorio de GitHub.
 
-Las presentaciones y prácticas se realizarán en la plataforma Zoom.
-
-> https://tum-conf.zoom.us/j/64627155588<br>
-> Meeting ID: 646 2715 5588<br>
-> Passcode: 943562
+Las presentaciones y prácticas se realizarán en la plataforma Teams.
 
 Al finalizar el curso, se espera que los participantes adquieran la capacidad de distinguir las diferentes tecnologías de secuenciación de material genético, sus principales características y distinguir el tipo de secuenciación y datos más adecuados en función de sus preguntas biológicas. También conocerá las herramientas actuales adecuadas para analizar los diferentes tipos de secuencias y desarrollar su propio pipeline de análisis para procesar los datos brutos hasta obtener matrices de variantes o de expresión génica. Con el desarrollo de actividades prácticas se espera que los alumnos comprendan y utilicen estadísticas que resumen aspectos de cantidad y calidad de los datos en los diferentes pasos del análisis y que identifiquen la fuente de potenciales sesgos y problemas en el procesamiento de datos NGS, comprendan los retos de los ensamblajes *de novo* y de referencia de genes/genomas.
 
