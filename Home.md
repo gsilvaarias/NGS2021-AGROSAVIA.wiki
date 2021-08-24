@@ -18,15 +18,16 @@ Al finalizar el curso, se espera que los participantes adquieran la capacidad de
 ## Programa
 |**Día** |**Fecha / Hora**|**Título**|**Profesor** | **Material** |
 | :--- |:---:| --- | --- | ---:|
-| 1 | 23/08 - 8 am | Presentación del curso | Gustavo | [Diapositivas]()<br>[Video]() |
-| 1 | 23/08 - 8-9 am | Introducción a las plataformas de secuenciación de alto rendimiento | Gustavo | [Diapositivas]()<br>[Video]() |
+| 1 | 23/08 - 8 am | Presentación del curso | Gustavo |  |
+| 1 | 23/08 - 8-9 am | Introducción a las plataformas de secuenciación de alto rendimiento | Gustavo | [Diapositivas](https://github.com/gsilvaarias/NGS2021-AGROSAVIA/blob/main/Presentations/01.Introduction_to_NGS.pdf)<br>[Video]() |
 | 1 | 23/08 - 9-10 am | Presentación de los participantes del grupo I | - | - |
-| 1 | 23/08 - 10-11 am | Diseño de experimentos de NGS | Gustavo | [Diapositivas]()<br>[Video]() |
+| 1 | 23/08 - 10-11 am | Diseño de experimentos de NGS | Gustavo | [Diapositivas](https://github.com/gsilvaarias/NGS2021-AGROSAVIA/blob/main/Presentations/02.Experimental_design.pdf)<br>[Video]() |
 | 1 | 23/08 - 11-12 am| Presentación de los participantes del grupo II | - | - |
-| 1 | 23/08 - 2-4 pm | [Conexión al cluster](https://github.com/gsilvaarias/NGS2021-AGROSAVIA/wiki/00.-Conexi%C3%B3n-al-cluster)<br>[Introducción práctica a Linux y la línea de comandos](https://github.com/gsilvaarias/NGS2021-AGROSAVIA/wiki/01.-Linux-Commands-Cheat-Sheet) | Gustavo | [Diapositivas]()<br>[Video]() |
+| 1 | 23/08 - 2-4 pm | [Conexión al cluster](https://github.com/gsilvaarias/NGS2021-AGROSAVIA/wiki/00.-Conexi%C3%B3n-al-cluster) | Gustavo | [Diapositivas](https://github.com/gsilvaarias/NGS2021-AGROSAVIA/blob/main/Presentations/03.Cluster_connection.pdf)<br>[Video]() |
+| 1 | 23/08 - 2-4 pm | [Introducción práctica a Linux y la línea de comandos](https://github.com/gsilvaarias/NGS2021-AGROSAVIA/wiki/01.-Linux-Commands-Cheat-Sheet) | Gustavo | [Diapositivas]https://github.com/gsilvaarias/NGS2021-AGROSAVIA/blob/main/Presentations/04.Introduction_to_Linux.pdf)<br>[Video]() |
 ||||||
 | 2 | 24/08 - 8-11 am | [Bases de datos NGS, tipos de datos y formatos](https://github.com/gsilvaarias/NGS2021-AGROSAVIA/wiki/02.-Bases-de-datos-y-formatos-de-archivos-NGS) | Gustavo | [Diapositivas]()<br>[Video]() |
-| 2 | 24/08 - 1-4 pm | [Control de calidad y limpieza de datos](https://github.com/gsilvaarias/NGS2021-AGROSAVIA/wiki/03.-Control-de-calidad-y-limpieza-de-datos) | Edgardo | [Diapositivas]()<br>[Video]() |
+| 2 | 24/08 - 1-4 pm | [Control de calidad y limpieza de datos](https://github.com/gsilvaarias/NGS2021-AGROSAVIA/wiki/03.-Control-de-calidad-y-limpieza-de-datos) | Edgardo | [Diapositivas](https://github.com/gsilvaarias/NGS2021-AGROSAVIA/blob/main/Presentations/05_Databases_FileTypes.pdf)<br>[Video]() |
 ||||||
 | 3 | 25/08 - 8-11 am | Ensamblado de genoma *de novo* | Edgardo | [Diapositivas]()<br>[Video]() |
 | 3 | 25/08 - 1-4 pm | Ensamblado de transcriptoma *de novo* | Gustavo | [Diapositivas]()<br>[Video]() |
