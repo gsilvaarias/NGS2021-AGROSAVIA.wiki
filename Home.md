@@ -18,7 +18,7 @@ Al finalizar el curso, se espera que los participantes adquieran la capacidad de
 ## Programa
 |**Día** |**Fecha / Hora**|**Título**|**Profesor** | **Material** |
 | :--- |:---:| --- | --- | ---:|
-| 1 | 23/08 - 8 am | Presentación del curso | Gustavo |  |
+| 1 | 23/08 - 8 am | Presentación del curso | Juan Diego - Paula |  |
 | 1 | 23/08 - 8-9 am | Introducción a las plataformas de secuenciación de alto rendimiento | Gustavo | [Diapositivas](https://github.com/gsilvaarias/NGS2021-AGROSAVIA/blob/main/Presentations/01.Introduction_to_NGS.pdf)<br>[Video]() |
 | 1 | 23/08 - 9-10 am | Presentación de los participantes del grupo I | - | - |
 | 1 | 23/08 - 10-11 am | Diseño de experimentos de NGS | Gustavo | [Diapositivas](https://github.com/gsilvaarias/NGS2021-AGROSAVIA/blob/main/Presentations/02.Experimental_design.pdf)<br>[Video]() |
@@ -29,11 +29,11 @@ Al finalizar el curso, se espera que los participantes adquieran la capacidad de
 | 2 | 24/08 - 8-11 am | [Bases de datos NGS, tipos de datos y formatos](https://github.com/gsilvaarias/NGS2021-AGROSAVIA/wiki/02.-Bases-de-datos-y-formatos-de-archivos-NGS) | Gustavo | [Diapositivas]()<br>[Video]() |
 | 2 | 24/08 - 1-4 pm | [Control de calidad y limpieza de datos](https://github.com/gsilvaarias/NGS2021-AGROSAVIA/wiki/03.-Control-de-calidad-y-limpieza-de-datos) | Edgardo | [Diapositivas](https://github.com/gsilvaarias/NGS2021-AGROSAVIA/blob/main/Presentations/05_Databases_FileTypes.pdf)<br>[Video]() |
 ||||||
-| 3 | 25/08 - 8-11 am | Ensamblado de genoma *de novo* | Edgardo | [Diapositivas]()<br>[Video]() |
-| 3 | 25/08 - 1-4 pm | Ensamblado de transcriptoma *de novo* | Gustavo | [Diapositivas]()<br>[Video]() |
+| 3 | 25/08 - 8-11 am | [Ensamblado de genoma *de novo*](https://github.com/gsilvaarias/NGS2021-AGROSAVIA/wiki/04.-de-novo-assembly) | Edgardo | [Diapositivas]()<br>[Video]() |
+| 3 | 25/08 - 1-4 pm | [Ensamblado de transcriptoma *de novo*](https://github.com/gsilvaarias/NGS2021-AGROSAVIA/wiki/04.-de-novo-assembly#2-basic-transcriptome-assembly) | Gustavo | [Diapositivas]()<br>[Video]() |
 ||||||
-| 4 | 26/08 - 8-11 am | Librerías genómicas de representación reducida I | Edgardo | [Diapositivas]()<br>[Video]() |
-| 4 | 26/08 - 1-4 pm | Librerías genómicas de representación reducida II | Gustavo | [Diapositivas]()<br>[Video]() |
+| 4 | 26/08 - 8-11 am | [Librerías genómicas de representación reducida (RADseq)](https://github.com/gsilvaarias/NGS2021-AGROSAVIA/wiki/05.-Radseq) | Gustavo | [Diapositivas]()<br>[Video]() |
+| 4 | 26/08 - 1-4 pm | Librerías genómicas de representación reducida II (Capture seq) | Edgardo | [Diapositivas]()<br>[Video]() |
 ||||||
 | 5 | 27/08 - 8-11 am | Mapeo de ‘reads’ a genoma de referencia  | Edgardo | [Diapositivas]()<br>[Video]() |
 | 5 | 27/08 - 1-4 pm | Detección de variaciones | Gustavo | [Diapositivas]()<br>[Video]() |
