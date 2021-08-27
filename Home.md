@@ -36,7 +36,7 @@ Al finalizar el curso, se espera que los participantes adquieran la capacidad de
 | 4 | 26/08 - 1-4 pm | Librerías genómicas de representación reducida II (Capture seq) | Edgardo | [Diapositivas]()<br>[Video]() |
 ||||||
 | 5 | 27/08 - 8-11 am | [Mapeo de ‘reads’ a genoma de referencia](https://github.com/gsilvaarias/NGS2021-AGROSAVIA/wiki/06.-Short-Read-Alignment-a.k.a-Mapping)  | Edgardo | [Diapositivas]()<br>[Video]() |
-| 5 | 27/08 - 1-4 pm | Detección de variaciones | Gustavo | [Diapositivas]()<br>[Video]() |
+| 5 | 27/08 - 1-4 pm | [Detección de variaciones](https://github.com/gsilvaarias/NGS2021-AGROSAVIA/wiki/07.-Variant-calling,-filtering,-and-analysis) | Gustavo | [Diapositivas]()<br>[Video]() |
 
 
 
